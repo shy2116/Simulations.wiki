@@ -8,10 +8,10 @@
 
 ``
 # Insurance Risk Mode
-    'def itm(pmf):
+    def itm(pmf):
 	cumul = 0.0
 	x = random.random()
 	for i in range(len(pmf)):
 		cumul += pmf[i]
 		if x < cumul:
-			return i'
+			return i
