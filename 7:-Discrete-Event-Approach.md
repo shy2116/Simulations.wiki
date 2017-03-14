@@ -12,4 +12,6 @@
 Initialize
 
 Update Step  
-Case 1: t_E
+**Case 1:** tE > T:
+
+**Case 2:** tE <= T:
