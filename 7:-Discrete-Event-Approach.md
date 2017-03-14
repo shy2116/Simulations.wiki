@@ -6,5 +6,10 @@
 5. Insurance Risk Model  
 6. Repair Problem  
 
-# Insurance Risk Mode
-   
+
+
+## Insurance Risk Mode
+Initialize
+
+Update Step  
+Case 1: t_E
