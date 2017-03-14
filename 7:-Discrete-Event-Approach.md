@@ -8,7 +8,7 @@
 
 
 
-## Insurance Risk Mode
+## Insurance Risk Model
 Initialize
 
 Update Step  
